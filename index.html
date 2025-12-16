@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Web Application | Frontend Task</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+<header class="header">
+  <div class="header-left">
+    <div class="hamburger" id="hamburger">&#9776;</div>
+    <div class="logo">Hii, this is Frontend work  </div>
+  </div>
+</header>
+
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <nav>
+      <ul>
+        <li><a href="#container1">Home</a></li>
+        <li><a href="#container2">About</a></li>
+        <li><a href="#container3">Gallery</a></li>
+        <li><a href="#container4">Services</a></li>
+        <li><a href="#container5">Contact</a></li>
+        <li><a href="#container6">Testimonials</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Section -->
+  <main class="main-content">
+
+    <!-- Container 1: Carousel -->
+    <section id="container1" class="container carousel-container">
+      <h2>Image Carousel</h2>
+      <div class="carousel">
+        <div class="slides fade"><img src="https://picsum.photos/id/1018/800/300" alt="Slide 1"></div>
+        <div class="slides fade"><img src="https://picsum.photos/id/1015/800/300" alt="Slide 2"></div>
+        <div class="slides fade"><img src="https://picsum.photos/id/1019/800/300" alt="Slide 3"></div>
+        <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+        <a class="next" onclick="changeSlide(1)">&#10095;</a>
+      </div>
+    </section>
+
+    <!-- Container 2: Text Block -->
+    <section id="container2" class="container about-section">
+      <h2>About Us</h2>
+      <p>
+        We create elegant, responsive web designs that adapt to every device. 
+        This project demonstrates modern web techniques — CSS Grid, Flexbox, media queries, and JavaScript interactivity.
+      </p>
+    </section>
+
+    <!-- Container 3: Gallery -->
+    <section id="container3" class="container gallery-section">
+      <h2>Interactive Gallery</h2>
+      <div class="gallery-grid">
+        <img src="https://picsum.photos/id/1020/250/150" alt="">
+        <img src="https://picsum.photos/id/1021/250/150" alt="">
+        <img src="https://picsum.photos/id/1022/250/150" alt="">
+        <img src="https://picsum.photos/id/1023/250/150" alt="">
+      </div>
+    </section>
+
+    <!-- Container 4: Static Content -->
+    <section id="container4" class="container services-section">
+      <h2>Our Services</h2>
+      <div class="service-cards">
+        <div class="card">UI/UX Design</div>
+        <div class="card">Full Stack Development</div>
+        <div class="card">Cloud Integration</div>
+      </div>
+    </section>
+
+    <!-- Container 5: Buttons -->
+    <section id="container5" class="container action-section">
+      <h2>Get in Touch</h2>
+      <button class="btn btn-primary" onclick="alert('Thanks for contacting us!')">Button A</button>
+      <button class="btn btn-outline" onclick="alert('We will reach out soon!')">Button B</button>
+    </section>
+
+<!-- Container 6: Client Testimonials-->
+
+<section id="container6" class="container testimonial-section">
+  <h2>Client Testimonials</h2>
+
+  <div class="testimonial-slider">
+    <div class="testimonial-track">
+      <div class="testimonial-card">
+        <p>“Happy”</p>
+        <h4>- krish</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>“Hiiiiiii.”</p>
+        <h4>- bob</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>“How are you”</p>
+        <h4>- alice</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>“fien”</p>
+        <h4>- someTHING</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
